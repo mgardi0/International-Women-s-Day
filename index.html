@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ڕۆژی جیهانی ئافرەتان | کۆلێژی پەروەردە</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@300;400;600;700&display=swap');
+        
+        :root {
+            --deep-purple: #4A1D5D;
+            --charcoal-gray: #333333;
+            --champagne-gold: #D4AF37;
+            --soft-white: #F9F9F9;
+        }
+        body {
+            font-family: 'Noto Kufi Arabic', sans-serif;
+            background-color: var(--soft-white);
+            color: var(--charcoal-gray);
+        }
+        h1, h2, .eng-font {
+            font-family: 'Playfair Display', serif;
+        }
+        .text-purple { color: var(--deep-purple); }
+        .bg-purple { background-color: var(--deep-purple); }
+        .border-gold { border-color: var(--champagne-gold); }
+        .text-gold { color: var(--champagne-gold); }
+        
+        .gradient-overlay {
+            background: linear-gradient(135deg, rgba(74, 29, 93, 0.05) 0%, rgba(212, 175, 55, 0.05) 100%);
+        }
+        
+        .image-placeholder {
+            background: linear-gradient(135deg, #4A1D5D 0%, #2D1138 100%);
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .gold-accent {
+            width: 80px;
+            height: 4px;
+            background-color: var(--champagne-gold);
+            margin: 1.5rem 0;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="p-8 max-w-7xl mx-auto flex justify-between items-center">
+        <div class="text-2xl font-bold tracking-tighter text-purple eng-font">IWD <span class="text-gold">2026</span></div>
+        <div class="hidden md:flex space-x-8 space-x-reverse text-sm font-medium">
+            <a href="#" class="hover:text-gold transition-colors">دیدگامان</a>
+            <a href="#" class="hover:text-gold transition-colors">کاریگەری</a>
+            <a href="#" class="hover:text-gold transition-colors">بەشداربە لەگەڵمان</a>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-8 py-12 md:py-24 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        
+        <div>
+            <p class="text-gold font-semibold tracking-widest mb-4">ڕێزلێنان لە لێهاتوویی</p>
+            <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
+                پێشەنگانی گۆڕانکاری لە <br>
+                <span class="text-purple italic">کۆلێژی پەروەردە</span>
+            </h1>
+            <div class="gold-accent"></div>
+            <p class="text-lg text-gray-600 mb-10 max-w-md leading-relaxed">
+                شانازی بە هێز و توانای قوتابیانی ئافرەت دەکەین لە کۆلێژی پەروەردە. لەم ڕۆژەدا، ڕێز لەو پەروەردەکارە دڵسۆزانە دەگرین کە بە زانست و پێشەنگایەتییان داهاتووی نەوەکانمان دادەڕێژن.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4">
+                <button class="bg-purple text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-all shadow-lg">
+                    زیاتر بخوێنەوە
+                </button>
+                <button class="border border-purple text-purple px-8 py-4 rounded-full font-semibold hover:bg-purple hover:text-white transition-all">
+                    پەیامی پەروەردەییمان
+                </button>
+            </div>
+        </div>
+
+        <div>
+            <div class="image-placeholder aspect-[4/5] relative flex items-center justify-center">
+                
+                <img src="mars.png" alt="وێنەی قوتابیانی کۆلێژی پەروەردە" class="w-full h-full object-cover rounded-[24px] relative z-10 shadow-lg">
+                
+                <div class="absolute -top-4 -right-4 w-24 h-24 bg-gold rounded-full opacity-20 blur-2xl z-0"></div>
+                <div class="absolute -bottom-8 -left-8 w-40 h-40 bg-purple rounded-full opacity-10 blur-3xl z-0"></div>
+            </div>
+        </div>
+    </main>
+
+    <section class="gradient-overlay py-24 px-8 mt-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-4 text-purple">پەروەردەی دروست</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">کارکردن لەسەر بنەما زانستی و دەروونییەکان بۆ بونیادنانی کۆمەڵگەیەکی تەندروست و هۆشیار لە ڕێگەی پەروەردەوە.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-4 text-purple">گەیاندنی زانست</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">لێهاتوویی قوتابیانمان لە گەیاندنی پەیامی زانست و مەعریفە، و ئامادەکردنی نەوەی داهاتوو بۆ ڕووبەڕووبوونەوەی ئاستەنگەکان.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-4 text-purple">پێشەنگایەتی</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">ئافرەتانی کۆلێژەکەمان پێوەرە زێڕینەکانی سەرکردایەتی پەیڕەو دەکەن و دەبنە ڕووناکی بۆ هەموو بوارەکانی ژیان.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-gray-200 text-center">
+        <p class="text-xs uppercase tracking-[0.2em] text-gray-400">© 2026 ڕۆژی جیهانی ئافرەتان • قوتابیانی کۆلێژی پەروەردە</p>
+    </footer>
+
+</body>
+</html>
